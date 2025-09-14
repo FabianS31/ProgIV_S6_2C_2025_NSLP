@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Entrega de Semana6 para ProgramaciónIV NSLP2C2025</title>
+    </head>
+
+    <body>
+        <h1> Entrega de Semana6 para ProgramaciónIV NSLP2C2025 </h1> 
+        <h2>Datos de usuarios</h2>
+
+        <form id="datos">
+            <div>
+                <label>Usuario</label>
+                <input type="text" name="nombre">
+            </div>
+            <br>
+            <div>
+                <label>Edad</label>
+                <input type="number" name="edad">
+            </div>
+            <br>
+            <div>
+                <label>Ocupacion</label>
+                <input type="text" name="ocupacion">
+            </div>
+            <br>
+            <div id="listaUsuarios"></div>
+            <button type="submit" id="BotonEnviar">Enviar</button>
+        </form>
+        
+        <h3>Usuarios registrados:</h3>
+            <div id="listaUsuarios"></div>
+        
+        <button type="button" id="filtrarAdultos">Mostrar solo mayores de edad</button>
+        <button type="button" id="mostrarTodos">Mostrar todos los usuarios</button>
+        <div id="contenedorUsuarios"></div>
+
+
+        <script src="Usuarios.js" type="text/javascript"></script>
+    </body>
+</html>
